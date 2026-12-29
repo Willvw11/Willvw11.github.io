@@ -36,6 +36,12 @@ body {
   border-radius: 50%;     /* Turns a square box into a circle */
   overflow: hidden;       /* Clips/cuts off anything sticking outside the circle */
   display: block;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+
+.logo-frame:hover {
+  width: 60px;
+  height:60px;
 }
 
 .logo-frame img {
